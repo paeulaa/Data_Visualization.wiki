@@ -72,16 +72,17 @@
 ## Dependencies
 
 ### Technical
-- Survey data source: [TODO: 哪裡來——研究團隊提供？自己 collect？]
-- D3.js v[TODO: 版本]
+- Survey data source: Public dataset sourced from Kaggle by team member Jingjing (131 anonymized student responses on generative AI usage in higher education)
+- D3.js
 - React framework
 - SQLite for local data storage
 - Vercel for deployment
 
 ### Process / Stakeholder
-- [TODO: 課程指導老師審核流程？]
-- [TODO: data ethics / IRB approval？]
-- [TODO: 跟團隊其他兩位的協調節奏？]
+
+- Course instructor served as primary stakeholder, providing the capstone brief and reviewing progress at key milestones
+- Dataset sourced from Kaggle (publicly available); no IRB approval or data collection required
+- Team synced weekly to align on progress and blockers; Product Owner (me) maintained scope and prioritized features
 
 ---
 
@@ -91,6 +92,7 @@
 
 | Iteration | Focus | Outcome |
 |---|---|---|
+| 0 | Scope & approach decision | Pivoted from traditional Tableau demo to custom React + D3.js frontend; instructor recommended D3.js |
 | 1 | Data pipeline (text → numeric → JSON) | Functional ETL with 131 responses processed |
 | 2 | Static ripple visualization | First D3.js render of rings + dots |
 | 3 | Interaction layer | Hover tooltips, ripple animation |
