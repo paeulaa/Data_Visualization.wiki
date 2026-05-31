@@ -56,8 +56,6 @@ Chosen for zero-config deployment of React apps, free tier sufficient for projec
 
 ## Repository Structure
 
-## 📁 Repository Structure
-
 ```
 Data_Visualization/
 ├── client/                # React + D3.js frontend
