@@ -1,5 +1,3 @@
-# Development Plan & Iterations
-
 > Retrospective documentation of how the team planned, sequenced, and delivered the project.
 
 ## Task Dependencies
