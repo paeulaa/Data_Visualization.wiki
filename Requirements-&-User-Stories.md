@@ -1,8 +1,8 @@
 # Requirements & User Stories
 
-> 📝 Retrospective documentation reconstructing the project's requirements as captured during scoping discussions and development.
+> Retrospective documentation reconstructing the project's requirements as captured during scoping discussions and development.
 
-## 🎯 Functional Requirements
+## Functional Requirements
 
 ### Data Ingestion & Transformation
 - **FR-1**: Extract raw survey responses (text format) from 131 student participants
@@ -25,7 +25,7 @@
 
 ---
 
-## ⚙️ Non-Functional Requirements
+## Non-Functional Requirements
 
 - **Performance**: Smooth animation with 131 nodes rendered simultaneously
 - **Browser compatibility**: Modern evergreen browsers (Chrome, Firefox, Safari, Edge)
@@ -34,7 +34,7 @@
 
 ---
 
-## 👤 User Stories
+## User Stories
 
 ### As a researcher studying AI adoption in higher education
 
@@ -69,7 +69,7 @@
 
 ---
 
-## 🔗 Dependencies
+## Dependencies
 
 ### Technical
 - Survey data source: [TODO: 哪裡來——研究團隊提供？自己 collect？]
@@ -85,7 +85,7 @@
 
 ---
 
-## 🔄 Iteration History (High-Level)
+## Iteration History (High-Level)
 
 > *Documented retrospectively. The team followed an **iterative, agile-inspired process**—prototyping, demoing internally, gathering feedback, and revising—though without formal Scrum ceremonies.*
 
