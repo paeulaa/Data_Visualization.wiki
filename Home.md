@@ -1,10 +1,10 @@
 # The Learning Ripple Effect of Chatbots
 
-> **Retrospective documentation.** This wiki documents the project's requirements, technical decisions, and iteration history as a portfolio reference. The project itself was built and deployed in [TODO: 年份].
+> **Retrospective documentation.** This wiki documents the project's requirements, technical decisions, and iteration history as a portfolio reference. The project itself was built and deployed in 2024.
 
 ## Project Overview
 
-An interactive data visualization that explores how 131 university students engage with generative AI in their learning. Survey responses are rendered as concentric "ripples" of agreement and frequency—revealing patterns of AI adoption across degrees, majors, and demographics.
+An interactive data visualization that explores how 131 university students engage with generative AI in their learning. Survey responses are rendered as concentric "ripples" of agreement and frequency revealing patterns of AI adoption across degrees, majors, and demographics.
 
 **🌐 Live Demo**: https://dataviz-eta.vercel.app/  
 **📂 Repository**: https://github.com/paeulaa/Data_Visualization
@@ -13,12 +13,12 @@ An interactive data visualization that explores how 131 university students enga
 
 ## Problem & Motivation
 
-As generative AI tools spread rapidly across higher education, educators and researchers need a clearer picture of how students actually adopt and use these tools in their learning workflows. Static survey reports flatten this nuance—we wanted an interactive tool that makes patterns of AI engagement explorable, not just readable.
+As generative AI tools spread rapidly across higher education, educators and researchers need a clearer picture of how students actually adopt and use these tools in their learning workflows. Static survey reports flatten this nuance, we wanted an interactive tool that makes patterns of AI engagement explorable, not just readable.
 
 **Key questions we wanted users to be able to answer:**
 - How frequently are students using generative AI tools in different academic contexts?
 - Do adoption patterns differ across degree levels, majors, or demographic groups?
-- Where do attitudes (agreement) and behaviors (frequency) align—or diverge?
+- Where do attitudes (agreement) and behaviors (frequency) align or diverge?
 
 
 
