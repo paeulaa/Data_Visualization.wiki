@@ -65,10 +65,3 @@ Users can navigate questions, observe ripple animations on interaction, and visu
 - Codebase maintained on GitHub with retrospective documentation (this wiki)
 
 
-
-## Wiki Navigation
-
-1. **Project Overview** ← You are here
-2. [Requirements & User Stories](#)
-3. [Technical Specification](#) *(coming soon)*
-4. [Development Plan & Iterations](#) *(coming soon)*
