@@ -4,7 +4,7 @@
 
 ## Task Dependencies
 
-Work was sequenced based on data flow dependencies — each phase depended on the output of the previous one:
+Work was sequenced based on data flow dependencies, each phase depended on the output of the previous one:
 
 ```
 Iteration 0: Scope Decision
@@ -45,7 +45,7 @@ Iteration 4: Filter, Polish & Deploy
 
 ## How We Worked
 
-The team followed an **iterative, agile-inspired process** — though without formal Scrum ceremonies (no fixed sprint length, no daily standups, no Scrum Master role):
+The team followed an **iterative, agile-inspired process**, though without formal Scrum ceremonies (no fixed sprint length, no daily standups, no Scrum Master role):
 
 - **Weekly syncs** to review progress and surface blockers
 - **Internal demos** at the end of each iteration to validate direction
