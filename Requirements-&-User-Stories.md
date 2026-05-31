@@ -21,7 +21,7 @@
 ### User Interaction
 - **FR-9**: Provide question navigation allowing users to switch between survey questions
 - **FR-10**: On node hover, display tooltip with student demographic details (degree, major, gender)
-- **FR-11**: [TODO: 其他互動——過濾、切換 view、download data？]
+- **FR-11**: Provide department/major filter allowing users to isolate and compare responses from specific academic programs within the visualization
 
 ---
 
