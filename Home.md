@@ -50,9 +50,9 @@ Users can navigate questions, observe ripple animations on interaction, and visu
 
 | Member | Role | Responsibilities |
 |---|---|---|
-| **Jui Chien Chen (me)** | Product Owner & Lead Developer | Led brainstorming, defined scope, designed information architecture, built ETL pipeline, developed D3.js visualizations |
-| [TODO: Member 2] | [TODO: Role] | [TODO: 主要貢獻] |
-| [TODO: Member 3] | [TODO: Role] | [TODO: 主要貢獻] |
+| **Juichien(me)** | Product Owner & Lead Developer | Led brainstorming, defined scope, designed information architecture, built ETL pipeline, developed D3.js visualizations |
+| Jingjing | Questionnaire Researcher | Designed survey instrument, collected and cleaned raw response data |
+| Yi | Developer | Assisted with data processing pipeline and contributed to frontend UI design |
 
 
 
