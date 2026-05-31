@@ -29,8 +29,8 @@
 
 - **Performance**: Smooth animation with 131 nodes rendered simultaneously
 - **Browser compatibility**: Modern evergreen browsers (Chrome, Firefox, Safari, Edge)
-- **Responsiveness**: [TODO: 有做 responsive 嗎？還是純 desktop?]
-- **Accessibility**: [TODO: 鍵盤導航、色弱友善色彩、aria labels?]
+- **Responsiveness**: Desktop-optimized; responsive layout was not in project scope
+- **Accessibility**: Not formally addressed in initial scope; identified as a future improvement area
 
 ---
 
