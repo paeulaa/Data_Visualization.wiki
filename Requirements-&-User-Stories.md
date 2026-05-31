@@ -23,8 +23,6 @@
 - **FR-10**: On node hover, display tooltip with student demographic details (degree, major, gender)
 - **FR-11**: Provide department/major filter allowing users to isolate and compare responses from specific academic programs within the visualization
 
----
-
 ## Non-Functional Requirements
 
 - **Performance**: Smooth animation with 131 nodes rendered simultaneously
@@ -32,7 +30,6 @@
 - **Responsiveness**: Desktop-optimized; responsive layout was not in project scope
 - **Accessibility**: Not formally addressed in initial scope; identified as a future improvement area
 
----
 
 ## User Stories
 
@@ -67,7 +64,13 @@
 > - Publicly accessible with no login
 > - Interaction intuitive without instructions
 
----
+> **US-5**: As a researcher, I want to filter responses by academic department, so that I can isolate and compare AI adoption patterns across different programs.
+> 
+> **Acceptance criteria**:
+> - Filter control allows selecting specific department(s)
+> - Visualization updates to show only filtered responses
+> - Can reset filter to return to full dataset view
+
 
 ## Dependencies
 
@@ -84,7 +87,7 @@
 - Dataset sourced from Kaggle (publicly available); no IRB approval or data collection required
 - Team synced weekly to align on progress and blockers; Product Owner (me) maintained scope and prioritized features
 
----
+
 
 ## Iteration History (High-Level)
 
