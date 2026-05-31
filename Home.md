@@ -59,9 +59,10 @@ Users can navigate questions, observe ripple animations on interaction, and visu
 
 ## Outcome
 
-- Deployed live at dataviz-eta.vercel.app
-- Successfully visualized AI adoption patterns across 131 student responses spanning multiple degree levels, majors, and demographic groups
-- [TODO: 其他成果——對外展示？課程評分？拿去研究用？]
+
+- Deployed and live at [dataviz-eta.vercel.app](https://dataviz-eta.vercel.app/)
+- Visualized AI adoption patterns across 131 student responses spanning multiple degree levels, majors, and demographics
+- Codebase maintained on GitHub with retrospective documentation (this wiki)
 
 
 
