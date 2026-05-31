@@ -58,7 +58,7 @@ The team followed an **iterative, agile-inspired process**, though without forma
 ### What worked well
 - Starting with the data pipeline first eliminated ambiguity early — once we could see real data, design decisions became concrete
 - The ripple metaphor gave the project a clear visual identity that guided all subsequent design choices
-- Choosing D3.js over Tableau forced us to build real engineering skills
+- Evaluating multiple visualization approaches (Tableau → Python library → D3.js) before committing led to a well-informed technical decision — we didn't just pick the first option
 
 ### What I would do differently
 - Document requirements and decisions during the project, not after (this retrospective wiki is the fix)
