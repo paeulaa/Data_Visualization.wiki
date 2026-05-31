@@ -1,8 +1,8 @@
 # Technical Specification
 
-> 📝 Retrospective documentation of the project's technical architecture and key decisions.
+> Retrospective documentation of the project's technical architecture and key decisions.
 
-## 🏗 Architecture Overview
+## Architecture Overview
 
 The system follows a simple **ETL + SPA** architecture:
 
@@ -18,9 +18,8 @@ The system follows a simple **ETL + SPA** architecture:
 | Frontend | Interactive visualization | React + D3.js |
 | Deployment | Public hosting | Vercel |
 
----
 
-## 🔄 Data Flow
+## Data Flow
 
 1. **Extract**: Read raw CSV from Kaggle (131 student responses, text format)
 2. **Transform**: Map text responses to numeric values (Agreement 1-5, Frequency 1-5); attach demographic attributes (degree, major, gender)
@@ -28,9 +27,8 @@ The system follows a simple **ETL + SPA** architecture:
 4. **Serve**: Frontend fetches processed JSON from SQLite
 5. **Render**: React app passes data to D3.js, which renders concentric ripple visualization
 
----
 
-## 🔑 Key Technical Decisions
+## Key Technical Decisions
 
 ### ADR-001: Custom Frontend (D3.js) over Tableau
 
@@ -55,9 +53,8 @@ The system follows a simple **ETL + SPA** architecture:
 
 Chosen for zero-config deployment of React apps, free tier sufficient for project scale, and instant preview URLs for team review during iteration.
 
----
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 Data_Visualization/
@@ -75,10 +72,9 @@ Data_Visualization/
 
 [TODO: 確認一下這個資料夾結構跟你 repo 裡的實際結構對不對，不對就調]
 
----
 
-## 📚 Wiki Navigation
+## Wiki Navigation
 1. [Project Overview](Home)
 2. [Requirements & User Stories](Requirements-and-User-Stories)
-3. **Technical Specification** ← You are here
+3. **[Technical Specification](Technical-Specification)** ← You are here
 4. [Development Plan & Iterations](Development-Plan)
