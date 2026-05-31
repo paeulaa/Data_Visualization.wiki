@@ -52,7 +52,7 @@ Users can navigate questions, observe ripple animations on interaction, and visu
 |---|---|---|
 | **Juichien(me)** | Product Owner & Lead Developer | Led brainstorming, defined scope, designed information architecture, built ETL pipeline, developed D3.js visualizations |
 | Yi | Developer | Assisted with data processing pipeline and contributed to frontend UI design |
-| Jingjing | Questionnaire Researcher | Designed survey instrument, collected and cleaned raw response data |
+| Jingjing | Data Researcher | Sourced and identified the survey dataset from Kaggle; defined the project topic |
 
 
 
