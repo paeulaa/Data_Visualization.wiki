@@ -1,5 +1,3 @@
-# Technical Specification
-
 > Retrospective documentation of the project's technical architecture and key decisions.
 
 ## Architecture Overview
