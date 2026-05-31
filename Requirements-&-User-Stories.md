@@ -1,5 +1,3 @@
-# Requirements & User Stories
-
 > Retrospective documentation reconstructing the project's requirements as captured during scoping discussions and development.
 
 ## Functional Requirements
