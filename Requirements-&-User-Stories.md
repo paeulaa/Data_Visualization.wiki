@@ -47,9 +47,16 @@
 > - Hovering a node reveals demographic info
 > - Visual encoding supports cross-group comparison
 
+> **US-3**: As a researcher, I want to filter responses by academic department, so that I can isolate and compare AI adoption patterns across different programs.
+> 
+> **Acceptance criteria**:
+> - Filter control allows selecting specific department(s)
+> - Visualization updates to show only filtered responses
+> - Can reset filter to return to full dataset view
+
 ### As an educator designing AI-related curriculum
 
-> **US-3**: I want to see both attitudes (agreement) and behaviors (frequency) for each AI practice, so that I can identify gaps between what students believe and what they actually do.
+> **US-4**: I want to see both attitudes (agreement) and behaviors (frequency) for each AI practice, so that I can identify gaps between what students believe and what they actually do.
 > 
 > **Acceptance criteria**:
 > - Agreement shown by ring position
@@ -58,18 +65,13 @@
 
 ### As a student or general explorer
 
-> **US-4**: I want to explore peer responses so I can compare my own AI usage to my cohort.
+> **US-5**: I want to explore peer responses so I can compare my own AI usage to my cohort.
 > 
 > **Acceptance criteria**:
 > - Publicly accessible with no login
 > - Interaction intuitive without instructions
 
-> **US-5**: As a researcher, I want to filter responses by academic department, so that I can isolate and compare AI adoption patterns across different programs.
-> 
-> **Acceptance criteria**:
-> - Filter control allows selecting specific department(s)
-> - Visualization updates to show only filtered responses
-> - Can reset filter to return to full dataset view
+
 
 
 ## Dependencies
