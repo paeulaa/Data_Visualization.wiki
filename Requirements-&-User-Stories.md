@@ -100,7 +100,6 @@
 | 0 | Scope & approach decision | Pivoted from traditional Tableau demo to custom React + D3.js frontend; instructor recommended D3.js |
 | 1 | Data pipeline (text → numeric → JSON) | Functional ETL with 131 responses processed |
 | 2 | Static ripple visualization | First D3.js render of rings + dots |
-| 3 | Interaction layer | Hover tooltips, ripple animation |
+| 3 | Interaction layer | Hover tooltips, ripple animation, department filter |
 | 4 | Polish & deploy | UI refinement, Vercel deployment |
 
-[TODO: 補你記得的具體 milestone / 順序調整]
