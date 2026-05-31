@@ -56,21 +56,23 @@ Chosen for zero-config deployment of React apps, free tier sufficient for projec
 
 ## Repository Structure
 
+## 📁 Repository Structure
+
 ```
 Data_Visualization/
-├── client/          # React + D3.js frontend
-│   ├── src/
-│   │   ├── components/    # React components
-│   │   ├── data/          # Processed JSON data
-│   │   └── visualizations/ # D3.js rendering logic
-│   └── package.json
-├── server/          # Python ETL pipeline
-│   ├── etl.py            # Data transformation scripts
-│   └── database.sqlite   # SQLite database
+├── client/                # React + D3.js frontend
+│   ├── images/            # Project visuals & documentation assets
+│   ├── public/            # Static assets
+│   ├── src/               # Source code (components, D3 logic)
+│   ├── .gitignore
+│   ├── README.md
+│   ├── package.json
+│   ├── package-lock.json
+│   └── vercel.json        # Vercel deployment config
+├── server/                # Python ETL pipeline + SQLite
+├── .gitignore
 └── README.md
 ```
-
-[TODO: 確認一下這個資料夾結構跟你 repo 裡的實際結構對不對，不對就調]
 
 
 ## Wiki Navigation
