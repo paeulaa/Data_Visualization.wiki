@@ -108,6 +108,6 @@
 ## 📚 Wiki Navigation
 
 1. [Project Overview](Home)
-2. **Requirements & User Stories** ← You are here
-3. [Technical Specification](Technical-Specification) *(coming soon)*
-4. [Development Plan & Iterations](Development-Plan) *(coming soon)*
+2. **[Requirements & User Stories](Requirements-and-User-Stories)** ← You are here
+3. [Technical Specification](Technical-Specification)
+4. [Development Plan & Iterations](Development-Plan)
