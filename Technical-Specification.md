@@ -30,15 +30,16 @@ The system follows a simple **ETL + SPA** architecture:
 
 ## Key Technical Decisions
 
-### ADR-001: Custom Frontend (D3.js) over Tableau
+### ADR-001: Visualization approach, D3.js over Tableau and Python viz library
 
-| | Tableau | React + D3.js (chosen) |
-|---|---|---|
-| Customization | Limited to built-in chart types | Full control over visual design |
-| Interactivity | Basic filters/tooltips | Custom animations, ripple effects, hover behaviors |
-| Deployability | Tableau Public / Server | Standard web app on Vercel (free) |
-| Skill development | Drag-and-drop | Real frontend engineering experience |
-| Stakeholder input | Instructor recommended D3.js specifically | ✅ |
+| | Tableau | Python viz library | React + D3.js (chosen) |
+|---|---|---|---|
+| Customization | Limited to built-in chart types | More flexible but still constrained | Full control over visual design |
+| Interactivity | Basic filters/tooltips | No click/tap interaction support | Custom animations, ripple effects, hover, filter |
+| Web deployment | Tableau Public / Server | Requires additional frontend work | Standard web app on Vercel |
+| Stakeholder input | | | Instructor recommended D3.js ✅ |
+
+**Decision path**: Tableau → too limited → explored Python viz library → still couldn't support interactive click behaviors → chose D3.js for full interactivity control.
 
 ### ADR-002: SQLite over alternatives
 
