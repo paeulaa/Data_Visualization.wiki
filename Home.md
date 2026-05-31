@@ -67,7 +67,7 @@ Users can navigate questions, observe ripple animations on interaction, and visu
 
 ## Wiki Navigation
 
-1. **Project Overview** ← You are here
-2. [Requirements & User Stories](Requirements & User Stories)
-3. [Technical Specification](#) *(coming soon)*
-4. [Development Plan & Iterations](#) *(coming soon)*
+1. **[Project Overview](Home)** ← You are here
+2. [Requirements & User Stories](Requirements-and-User-Stories)
+3. [Technical Specification](Technical-Specification)
+4. [Development Plan & Iterations](Development-Plan)
